@@ -1,0 +1,5 @@
+step,problem,fix,rows_before,rows_after,rows_affected
+1,Year is missing (NaN),Drop rows with null Year,16598,16327,271
+2,"Year stored as float; 4 sparse post-2016 rows (2017, 2020)",Cast Year to int and filter Year <= 2016,16327,16323,4
+3,Publisher missing in 36 rows,Fill missing Publisher with 'Unknown',16323,16323,36
+4,Exact duplicate rows,Drop duplicates via drop_duplicates(),16323,16323,0
