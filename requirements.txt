@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+plotly
+scipy
+pyarrow
+statsmodels
+matplotlib
+seaborn
+scikit-learn
+groq
